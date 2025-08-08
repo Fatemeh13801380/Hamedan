@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>نقشه گردشگری همدان</title>
+    <meta charset="utf-8">
+    <style>
+        #map { width: 100%; height: 600px; }
+        .guide { margin: 10px; padding: 10px; background-color: #f9f9f9; border: 1px solid #ddd; }
+        .search-box { margin: 10px; }
+    </style>
+</head>
+<body>
+    <h1>نقشه گردشگری همدان</h1>
+    
+    <!-- بخش جست‌وجو -->
+    <div class="search-box">
+        <form method="POST">
+            <input type="text" name="search" placeholder="جستجو (نام یا نوع مکان)" style="padding: 5px;">
+            <input type="submit" value="جستجو" style="padding: 5px;">
+        </form>
+    </div>
+    
+    <!-- نمایش نقشه -->
+    <div id="map">{{ map_html | safe }}</div>
+    
+    <!-- راهنمای رنگ‌ها -->
+    <div class="guide">
+        <h3>راهنما:</h3>
+        <p><span style="color: blue;">●</span> آبی: مکان‌های تاریخی</p>
+        <p><span style="color: green;">●</span> سبز: مکان‌های طبیعی</p>
+        <p><span style="color: yellow;">●</span> زرد: مکان‌های مذهبی</p>
+    </div>
+</body>
+</html>
